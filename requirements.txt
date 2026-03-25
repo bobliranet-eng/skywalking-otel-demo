@@ -1,0 +1,14 @@
+# OpenTelemetry Core
+opentelemetry-api==1.27.0
+opentelemetry-sdk==1.27.0
+
+# OTLP Exporters (gRPC)
+opentelemetry-exporter-otlp==1.27.0
+opentelemetry-exporter-otlp-proto-grpc==1.27.0
+
+# Instrumentation
+opentelemetry-instrumentation==0.48b0
+
+# gRPC
+grpcio==1.66.0
+protobuf>=4.21.0

@@ -1,0 +1,9 @@
+# OpenTelemetry Core
+opentelemetry-api>=1.27.0
+opentelemetry-sdk>=1.27.0
+
+# OTLP Exporters (gRPC) - for Apache SkyWalking
+opentelemetry-exporter-otlp-proto-grpc>=1.27.0
+
+# gRPC (dependency for OTLP exporters)
+grpcio>=1.66.0
